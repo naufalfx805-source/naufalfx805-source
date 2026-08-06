@@ -1,15 +1,32 @@
 # naufalfx805-source
 
-Bug fixer and security researcher focused on GitHub, CI/CD workflows, and practical vulnerability research.
+Security-focused open-source contributor and bug fixer. I harden the unglamorous
+parts of real codebases — credential handling, auth flows, input validation, and
+the correctness bugs that only bite in production — and research CI/CD and
+supply-chain risk.
 
 ## Focus
 
-- Fixing reproducible bugs in open-source projects
-- Researching GitHub Actions, OIDC, workflow permissions, and supply-chain risk
-- Building small proof-of-concept labs to validate real attack paths
-- Writing clear reports with impact, reproduction steps, and practical fixes
+- Credential & auth hardening: file locking, ACL tightening, secret-file guards
+- API/CLI correctness: retry safety, response validation, typed error handling
+- GitHub Actions, OIDC, workflow permissions, and supply-chain risk
+- Clear reports with impact, reproduction steps, and practical fixes
 
-## Current Work
+## Selected Merged Work
+
+13 merged pull requests across production open-source projects:
+
+- **TestSprite CLI** — 8 merged PRs; recognized in the Season 3 CLI Improvement Track.
+  Locked credential-profile mutations against cross-process races, tightened Windows
+  credential ACLs, stopped non-idempotent request retries, and rejected malformed
+  API keys before dispatch.
+- **memanto** (moorcheh-ai) — guarded MCP batch operations against malformed results;
+  fixed noisy LLM JSON extraction.
+- **TrusTrove** (Soroban / Rust) — hardened a pool utilization overflow in a smart contract.
+
+**Tech:** TypeScript / Node.js · Python · Rust (Soroban) · Bash
+
+## Research Labs
 
 - GitHub Actions OIDC research labs:
   - [`oidc-caller-lab`](https://github.com/naufalfx805-source/oidc-caller-lab)
@@ -26,4 +43,6 @@ Bug fixer and security researcher focused on GitHub, CI/CD workflows, and practi
 
 ## Contact
 
-Open an issue or reach me through GitHub for bug reports, research collaboration, or reproducible security findings.
+**Open to freelance & contract work** — security review, hardening passes, and OSS
+contributions. Reach me at **naufalfx805@gmail.com**, or open an issue for bug
+reports and research collaboration.
