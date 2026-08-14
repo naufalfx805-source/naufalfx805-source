@@ -14,15 +14,17 @@ supply-chain risk.
 
 ## Selected Merged Work
 
-13 merged pull requests across production open-source projects:
+15 merged pull requests across production open-source projects:
 
-- **TestSprite CLI** — 8 merged PRs; recognized in the Season 3 CLI Improvement Track.
+- **TestSprite CLI** — 10 merged PRs; recognized in the Season 3 CLI Improvement Track.
   Locked credential-profile mutations against cross-process races, tightened Windows
-  credential ACLs, stopped non-idempotent request retries, and rejected malformed
-  API keys before dispatch.
+  credential ACLs, stopped non-idempotent request retries, rejected malformed
+  API keys before dispatch, and guarded secret-file reads behind typed validation errors.
 - **memanto** (moorcheh-ai) — guarded MCP batch operations against malformed results;
   fixed noisy LLM JSON extraction.
 - **TrusTrove** (Soroban / Rust) — hardened a pool utilization overflow in a smart contract.
+- **Loru** and **NokaMan** (mergeos-bounties) — closed test-coverage gaps in a
+  sign-language training toolkit and a CEFR writing-assessment pipeline.
 
 **Tech:** TypeScript / Node.js · Python · Rust (Soroban) · Bash
 
