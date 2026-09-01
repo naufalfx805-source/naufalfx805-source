@@ -1,50 +1,56 @@
-# naufalfx805-source
+### Naufal Hafizh
+**AI/ML Engineer — LLM & Agentic AI Systems, security-first**
 
-Security-focused open-source contributor and bug fixer. I harden the unglamorous
-parts of real codebases — credential handling, auth flows, input validation, and
-the correctness bugs that only bite in production — and research CI/CD and
-supply-chain risk.
+I build production-shaped LLM agent systems and care about the parts that break in
+production: model-output validation, untrusted-input boundaries, and numerical
+correctness. Python across the agentic stack — LLM orchestration, MCP tooling, CI/CD on
+cloud — with a security-research backbone from hardening real open-source codebases.
 
-## Focus
+📍 Indonesia · open to remote AI/ML roles & freelance/contract · ✉ naufalhfzh805@gmail.com
 
-- Credential & auth hardening: file locking, ACL tightening, secret-file guards
-- API/CLI correctness: retry safety, response validation, typed error handling
-- GitHub Actions, OIDC, workflow permissions, and supply-chain risk
-- Clear reports with impact, reproduction steps, and practical fixes
+---
 
-## Selected Merged Work
+#### 🔧 What I work with
+`Python` · `pytest` · `LLM agents` · `Multi-agent orchestration` · `MCP` ·
+`Model-output validation` · `Prompt-injection defense` · `Untrusted-input boundaries` ·
+`REST APIs / SDKs` · `Google Cloud Run` · `GitHub Actions` · `GPT-4o / OpenAI` ·
+`TypeScript / Node.js` · `Rust (Soroban)`
 
-15 merged pull requests across production open-source projects:
+---
 
+#### 📌 Selected work
+
+**🔥 [Firebreak](https://github.com/naufalfx805-source/firebreak) — Autonomous Cloud-Ops LLM Agent**
+An autonomous agent that diagnoses Google Cloud Run incidents, executes controlled
+remediation from a *typed action catalog*, verifies the result, and rolls back on failure.
+Safety-first: model-output validation, explicit safety policy, an audit ledger of every
+action, concurrency control. **529 automated tests** incl. chaos testing — **zero
+unauthorized mutations** across the suite.
+
+**🧮 Numerical-correctness research — [tenstorrent/tt-metal](https://github.com/tenstorrent/tt-metal)**
+Independently found and root-caused a floating-point cancellation defect in
+`ttnn.hardsigmoid` / `ttnn.hardswish` — up to **25% relative error** on the FP32 path,
+reaching MobileNetV3 / EfficientNet-class workloads. Built a dependency-free IEEE-754 model
+to prove it; the proposed fix was **adopted verbatim into an official maintainer-track PR**.
+
+**🧠 MCP & LLM tooling — memanto (moorcheh-ai)**
+Guarded MCP batch operations against malformed results; fixed noisy LLM JSON extraction —
+the untrusted-output boundary work that keeps agent pipelines from silently corrupting.
+
+**🛡 Security & correctness — 15 merged PRs across production OSS**
 - **TestSprite CLI** — 10 merged PRs; recognized in the Season 3 CLI Improvement Track.
   Locked credential-profile mutations against cross-process races, tightened Windows
-  credential ACLs, stopped non-idempotent request retries, rejected malformed
-  API keys before dispatch, and guarded secret-file reads behind typed validation errors.
-- **memanto** (moorcheh-ai) — guarded MCP batch operations against malformed results;
-  fixed noisy LLM JSON extraction.
-- **TrusTrove** (Soroban / Rust) — hardened a pool utilization overflow in a smart contract.
-- **Loru** and **NokaMan** (mergeos-bounties) — closed test-coverage gaps in a
-  sign-language training toolkit and a CEFR writing-assessment pipeline.
-
-**Tech:** TypeScript / Node.js · Python · Rust (Soroban) · Bash
-
-## Research Labs
-
+  credential ACLs, stopped non-idempotent retries, rejected malformed API keys before
+  dispatch, guarded secret-file reads behind typed validation.
+- **TrusTrove** (Soroban / Rust) — hardened a pool-utilization overflow in a smart contract.
 - GitHub Actions OIDC research labs:
-  - [`oidc-caller-lab`](https://github.com/naufalfx805-source/oidc-caller-lab)
-  - [`oidc-callee-lab`](https://github.com/naufalfx805-source/oidc-callee-lab)
-- Bug fixing and security research notes:
-  - [`bug-hunter`](https://github.com/naufalfx805-source/bug-hunter)
+  [`oidc-caller-lab`](https://github.com/naufalfx805-source/oidc-caller-lab) ·
+  [`oidc-callee-lab`](https://github.com/naufalfx805-source/oidc-callee-lab)
 
-## Principles
+---
 
-- Reproduce first, report second
-- Keep fixes minimal and reviewable
-- Show exploitability with controlled proof of concept
-- Prefer clear evidence over broad claims
+#### Principles
+Reproduce first, report second · minimal, reviewable fixes · clear evidence over broad claims.
 
-## Contact
-
-**Open to freelance & contract work** — security review, hardening passes, and OSS
-contributions. Reach me at **naufalfx805@gmail.com**, or open an issue for bug
-reports and research collaboration.
+<sub>D4 (Applied Bachelor), Biomedical / Electromedical Engineering · expected 2027 ·
+AI Factory certified (GPT-4o / OpenAI, 2026)</sub>
