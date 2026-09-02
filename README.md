@@ -34,7 +34,7 @@ reaching MobileNetV3 / EfficientNet-class workloads. Built a dependency-free IEE
 to prove it; the proposed fix was **adopted verbatim into an official maintainer-track PR**.
 
 **🏅 MCP Sentinel — Top 4 of 296, lablab.ai AI Factory Hackathon (2026)**
-A security layer for MCP agent tooling. Placed **#4 of 296 shipped projects** by community
+An MCP security proxy that validates tool calls between agents and MCP servers. Placed **#4 of 296 shipped projects** by community
 vote at the AI Factory hackathon (3,711 participants, 1,122 teams).
 
 **🧠 MCP & LLM tooling — memanto (moorcheh-ai)**
