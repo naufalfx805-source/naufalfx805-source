@@ -33,6 +33,10 @@ Independently found and root-caused a floating-point cancellation defect in
 reaching MobileNetV3 / EfficientNet-class workloads. Built a dependency-free IEEE-754 model
 to prove it; the proposed fix was **adopted verbatim into an official maintainer-track PR**.
 
+**🏅 MCP Sentinel — Top 4 of 296, lablab.ai AI Factory Hackathon (2026)**
+A security layer for MCP agent tooling. Placed **#4 of 296 shipped projects** by community
+vote at the AI Factory hackathon (3,711 participants, 1,122 teams).
+
 **🧠 MCP & LLM tooling — memanto (moorcheh-ai)**
 Guarded MCP batch operations against malformed results; fixed noisy LLM JSON extraction —
 the untrusted-output boundary work that keeps agent pipelines from silently corrupting.
