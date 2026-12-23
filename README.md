@@ -3,7 +3,7 @@
 
 I build production-grade **AI agent systems, backend infrastructure, and MCP integrations** with strict safety boundaries: input/model-output validation, idempotent state machines, fail-closed policy engines, and clean CI verification.
 
-📍 Indonesia (`UTC+7`) · Open to **Remote Engineering Roles** (Full-time / Contract) · ✉ `naufalhfzh805@gmail.com`
+📍 Indonesia (`UTC+7`) · Open to **Remote Engineering Roles** (Full-time / Contract) · ✉ `naufalfx805@gmail.com`
 
 ---
 
